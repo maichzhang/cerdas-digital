@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cerdas Digital untuk Indonesia Maju</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  
+</head>
+
+<body>
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Memuat Website...</p>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#beranda">
+        <span class="brand-icon">T</span>
+        <span>
+          <strong>Telkom Indonesia</strong>
+          <small>Cerdas Digital</small>
+        </span>
+      </a>
+
+      <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list fs-1 text-danger"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#beranda"><i class="bi bi-house-door"></i> Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#profil"><i class="bi bi-building"></i> Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#program"><i class="bi bi-bullseye"></i> Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#berita"><i class="bi bi-newspaper"></i> Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri"><i class="bi bi-images"></i> Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak"><i class="bi bi-telephone"></i> Kontak</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-sm btn-outline-danger rounded-pill px-3" id="darkToggle">
+              <i class="bi bi-moon-stars"></i> Mode
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="beranda" class="hero-section">
+    <div class="hero-shape shape-1"></div>
+    <div class="hero-shape shape-2"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 g-5">
+        <div class="col-lg-7" data-aos="fade-right">
+          <span class="badge rounded-pill text-bg-light text-danger px-3 py-2 mb-3">
+            <i class="bi bi-wifi"></i> Kampanye Literasi Digital
+          </span>
+          <h1 class="display-3 fw-black text-white mb-3">
+            Cerdas Digital<br>
+            <span>untuk Indonesia Maju</span>
+          </h1>
+          <p class="lead text-white-75 mb-4">
+            Membangun masyarakat Indonesia yang aman, bijak, produktif, dan bertanggung jawab dalam menggunakan teknologi digital.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#program" class="btn btn-light btn-lg rounded-pill px-4 shadow-lg">
+              <i class="bi bi-play-circle"></i> Pelajari Program
+            </a>
+            <a href="#berita" class="btn btn-outline-light btn-lg rounded-pill px-4">
+              <i class="bi bi-newspaper"></i> Baca Berita
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5" data-aos="zoom-in">
+          <div class="poster-card">
+            <img src="assets/brosur-tugas2.png" class="img-fluid rounded-4" alt="Brosur Cerdas Digital">
+            <div class="floating-badge">
+              <i class="bi bi-shield-check"></i>
+              Internet Aman & Produktif
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3" data-aos="fade-up">
+          <div class="stat-card"><h2 class="counter" data-target="5000">0</h2><p>Peserta Edukasi</p></div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-card"><h2 class="counter" data-target="50">0</h2><p>Sekolah Mitra</p></div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-card"><h2 class="counter" data-target="20">0</h2><p>Kota/Kabupaten</p></div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-card"><h2 class="counter" data-target="100">0</h2><p>Komitmen Digital</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="profil" class="py-5">
+    <div class="container py-5">
+      <div class="text-center section-heading" data-aos="fade-up">
+        <span>Profil Perusahaan</span>
+        <h2>Telkom Indonesia</h2>
+        <p>Perusahaan telekomunikasi digital yang mendukung transformasi digital nasional.</p>
+      </div>
+
+      <div class="row g-4 mt-3">
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="info-card h-100">
+            <i class="bi bi-eye"></i>
+            <h4>Visi</h4>
+            <p>Menjadi perusahaan telekomunikasi digital yang mendukung masyarakat Indonesia agar lebih cerdas, aman, dan produktif dalam menggunakan internet.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="info-card h-100">
+            <i class="bi bi-rocket-takeoff"></i>
+            <h4>Misi</h4>
+            <p>Memberikan edukasi literasi digital, meningkatkan kesadaran keamanan internet, serta menyediakan layanan komunikasi digital yang bermanfaat.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="info-card h-100">
+            <i class="bi bi-briefcase"></i>
+            <h4>Bidang Usaha</h4>
+            <p>Layanan telekomunikasi, internet, teknologi informasi, komunikasi digital, dan edukasi literasi digital kepada masyarakat.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="organization mt-5" data-aos="fade-up">
+        <h3 class="text-center mb-4">Struktur Organisasi Program</h3>
+        <div class="org-level top">Direktur Utama</div>
+        <div class="org-line"></div>
+        <div class="row g-3 justify-content-center">
+          <div class="col-md-3"><div class="org-box">Manajer Program Digital</div></div>
+        </div>
+        <div class="org-line"></div>
+        <div class="row g-3">
+          <div class="col-md"><div class="org-box">Tim Edukasi</div></div>
+          <div class="col-md"><div class="org-box">Tim Publikasi</div></div>
+          <div class="col-md"><div class="org-box">Tim Dokumentasi</div></div>
+          <div class="col-md"><div class="org-box">Tim Layanan Masyarakat</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="program" class="py-5 bg-soft">
+    <div class="container py-5">
+      <div class="text-center section-heading" data-aos="fade-up">
+        <span>Fokus Program</span>
+        <h2>Materi Edukasi Digital</h2>
+        <p>Program dirancang agar masyarakat memahami manfaat sekaligus risiko penggunaan teknologi.</p>
+      </div>
+
+      <div class="row g-4 mt-3">
+        <div class="col-md-6 col-lg-3" data-aos="flip-left">
+          <div class="program-card"><i class="bi bi-shield-lock"></i><h4>Keamanan Digital</h4><p>Menjaga akun, perangkat, dan aktivitas online dari ancaman siber.</p></div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+          <div class="program-card"><i class="bi bi-person-lock"></i><h4>Data Pribadi</h4><p>Melindungi informasi pribadi agar tidak disalahgunakan pihak lain.</p></div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+          <div class="program-card"><i class="bi bi-chat-square-heart"></i><h4>Etika Digital</h4><p>Menggunakan media sosial secara sopan, bijak, dan bertanggung jawab.</p></div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+          <div class="program-card"><i class="bi bi-lightbulb"></i><h4>Produktif Digital</h4><p>Memanfaatkan internet untuk belajar, bekerja, dan mengembangkan usaha.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="berita" class="py-5">
+    <div class="container py-5">
+      <div class="section-heading text-center" data-aos="fade-up">
+        <span>Berita Perusahaan</span>
+        <h2>Telkom Indonesia Gelar Kampanye “Cerdas Digital untuk Indonesia Maju”</h2>
+      </div>
+
+      <article class="news-wrapper mt-4" data-aos="fade-up">
+        <div class="news-header">
+          <div>
+            <span class="news-category">Press Release</span>
+            <h3>Telkom Indonesia Luncurkan Kampanye Nasional Literasi Digital untuk Masyarakat</h3>
+          </div>
+          <div class="news-meta">
+            <i class="bi bi-calendar-event"></i> Jakarta, 5 Mei 2026<br>
+            <i class="bi bi-clock"></i> 4 menit baca
+          </div>
+        </div>
+
+<p><strong>Jakarta, 5 Mei 2026</strong> – PT Telkom Indonesia (Persero) Tbk resmi meluncurkan kampanye literasi digital nasional bertajuk <strong>“Cerdas Digital untuk Indonesia Maju”</strong> sebagai upaya meningkatkan pemahaman masyarakat dalam menggunakan teknologi digital secara bijak dan aman.</p>
+
+<p>Program ini diluncurkan oleh manajemen Telkom pada awal Mei 2026 dan akan dilaksanakan di berbagai kota di Indonesia. Kampanye ini menyasar pelajar, pelaku UMKM, serta masyarakat umum yang aktif menggunakan internet dalam kehidupan sehari-hari.</p>
+
+<p>Direktur Utama Telkom Indonesia menyampaikan bahwa program ini hadir sebagai respons terhadap meningkatnya penggunaan internet yang belum sepenuhnya diimbangi dengan literasi digital yang memadai. “Kami melihat masih banyak masyarakat yang rentan terhadap hoaks, penipuan digital, hingga penyalahgunaan data pribadi. Oleh karena itu, Telkom berinisiatif menghadirkan program edukasi yang mudah dipahami dan dapat diakses oleh semua kalangan,” ujarnya.</p>
+
+<p>Kampanye ini akan dilaksanakan melalui berbagai kegiatan, seperti seminar, pelatihan langsung, webinar, serta penyebaran konten edukatif melalui media sosial dan platform digital milik Telkom. Selain itu, Telkom juga bekerja sama dengan pemerintah daerah, komunitas digital, dan institusi pendidikan untuk memperluas jangkauan program.</p>
+
+<p>Melalui kampanye ini, Telkom berharap dapat menciptakan masyarakat yang lebih cerdas dalam memanfaatkan teknologi, sehingga mampu mendukung pertumbuhan ekonomi digital nasional. Program ini juga menjadi bagian dari komitmen Telkom dalam mendukung transformasi digital Indonesia secara berkelanjutan.</p>
+
+<p>Untuk informasi lebih lanjut, masyarakat dapat mengakses situs resmi Telkom atau mengikuti akun media sosial resmi perusahaan.</p>
+        <div class="share-box">
+          <span>Bagikan berita:</span>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="galeri" class="py-5 bg-soft">
+    <div class="container py-5">
+      <div class="section-heading text-center" data-aos="fade-up">
+        <span>Galeri</span>
+        <h2>Dokumentasi Komunikasi Perusahaan</h2>
+        <p>Galeri berisi brosur tugas 2 dan contoh kegiatan komunikasi perusahaan.</p>
+      </div>
+
+      <div class="row g-4 mt-3">
+        <div class="col-md-4" data-aos="zoom-in">
+          <div class="gallery-card" data-bs-toggle="modal" data-bs-target="#brosurModal">
+            <img src="assets/brosur-tugas2.png" alt="Brosur">
+            <div class="gallery-overlay"><i class="bi bi-search"></i><h5>Brosur Tugas 2</h5></div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+         <div class="placeholder-gallery">
+
+    <img src="assets/2.jpg"
+         class="img-fluid rounded shadow"
+         alt="Sosialisasi Literasi Digital">
+
+    <h5>Sosialisasi Literasi Digital</h5>
+
+    <p>Dokumentasi kegiatan komunikasi perusahaan kepada masyarakat.</p>
+
+</div>
+        </div>
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="placeholder-gallery">
+             <img src="assets/3.jpg"
+         class="img-fluid rounded shadow"
+         alt="Sosialisasi Literasi Digital">
+          
+            <h5>Corcomm Summit</h5>
+            <p>Dokumentasi Corcomm Summit Telkom Group 2026.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak" class="py-5 contact-section">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="badge text-bg-light text-danger rounded-pill px-3 py-2 mb-3">Kontak Kami</span>
+          <h2 class="fw-bold text-white">Mari Bersama Membangun Budaya Digital yang Sehat</h2>
+          <p class="text-white-75">Hubungi kami untuk informasi kegiatan edukasi, kerja sama, dan publikasi program.</p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="contact-card">
+            <p><i class="bi bi-geo-alt-fill"></i> Jakarta, Indonesia</p>
+            <p><i class="bi bi-envelope-fill"></i> Email: corcomm@telkom.co.id</p>
+            <p><i class="bi bi-telephone-fill"></i> Divisi Corporate Communication</p>
+            <p><i class="bi bi-globe2"></i> PT Telkom Indonesia (Persero) Tbk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">© 2026 Cerdas Digital untuk Indonesia Maju</p>
+      <div class="socials">
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#kontak" class="floating-contact"><i class="bi bi-whatsapp"></i></a>
+
+  <div class="modal fade" id="brosurModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content border-0 rounded-4 overflow-hidden">
+        <div class="modal-header">
+          <h5 class="modal-title">Brosur Tugas 2</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img src="assets/brosur-tugas2.png" class="w-100" alt="Brosur Tugas 2">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

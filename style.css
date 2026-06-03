@@ -1,0 +1,327 @@
+:root{
+  --telkom-red:#e4002b;
+  --telkom-blue:#173b8f;
+  --navy:#071936;
+  --soft:#f4f7fb;
+  --text:#1e293b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  color:var(--text);
+  overflow-x:hidden;
+}
+.fw-black{font-weight:900}
+.text-white-75{color:rgba(255,255,255,.78)}
+#loader{
+  position:fixed;inset:0;z-index:9999;
+  background:#fff;
+  display:grid;place-items:center;
+  text-align:center;
+}
+.spinner{
+  width:56px;height:56px;border-radius:50%;
+  border:6px solid #eee;
+  border-top-color:var(--telkom-red);
+  animation:spin 1s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.custom-navbar{
+  padding:16px 0;
+  transition:.35s ease;
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(16px);
+}
+.custom-navbar.scrolled{
+  padding:10px 0;
+  background:rgba(255,255,255,.96);
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.brand-icon{
+  width:44px;height:44px;border-radius:15px;
+  background:linear-gradient(135deg,var(--telkom-red),var(--telkom-blue));
+  color:#fff;
+  display:grid;place-items:center;
+  font-weight:900;font-size:24px;
+  box-shadow:0 12px 25px rgba(228,0,43,.25);
+}
+.navbar-brand strong{display:block;color:var(--navy);line-height:1}
+.navbar-brand small{display:block;color:#667085;font-size:12px}
+.nav-link{
+  font-weight:700;
+  color:var(--navy)!important;
+  border-radius:999px;
+  padding:9px 14px!important;
+}
+.nav-link:hover,.nav-link.active{
+  background:linear-gradient(135deg,rgba(228,0,43,.12),rgba(23,59,143,.12));
+  color:var(--telkom-red)!important;
+}
+.hero-section{
+  position:relative;
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 10% 15%,rgba(255,255,255,.22),transparent 26%),
+    linear-gradient(135deg,var(--telkom-blue) 0%, #5b1b8f 46%, var(--telkom-red) 100%);
+  overflow:hidden;
+}
+.hero-section:before{
+  content:"";
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.08) 1px, transparent 1px);
+  background-size:52px 52px;
+  mask-image:linear-gradient(to bottom,black,transparent);
+}
+.hero-shape{
+  position:absolute;border-radius:50%;
+  filter:blur(10px);
+  opacity:.45;
+  animation:float 6s ease-in-out infinite;
+}
+.shape-1{width:270px;height:270px;background:#fff;right:8%;top:18%}
+.shape-2{width:180px;height:180px;background:#ffd2da;left:7%;bottom:12%;animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-24px)}}
+.hero-section h1 span{color:#ffe1e7}
+.poster-card{
+  position:relative;
+  padding:16px;
+  border-radius:32px;
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(12px);
+  box-shadow:0 30px 80px rgba(0,0,0,.28);
+  transform:rotate(2deg);
+}
+.poster-card img{box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.floating-badge{
+  position:absolute;
+  left:-22px;
+  bottom:32px;
+  padding:14px 18px;
+  border-radius:18px;
+  background:#fff;
+  color:var(--telkom-blue);
+  font-weight:800;
+  box-shadow:0 18px 35px rgba(0,0,0,.18);
+}
+.stats-section{
+  margin-top:-55px;
+  position:relative;
+  z-index:2;
+}
+.stat-card{
+  background:#fff;
+  padding:28px 18px;
+  border-radius:26px;
+  box-shadow:0 18px 45px rgba(7,25,54,.12);
+}
+.stat-card h2{
+  color:var(--telkom-red);
+  font-weight:900;
+  font-size:42px;
+}
+.stat-card h2:after{content:"+"}
+.stat-card:nth-child(4) h2:after{content:"%"}
+.stat-card p{font-weight:700;color:#667085;margin:0}
+.section-heading span{
+  color:var(--telkom-red);
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.09em;
+}
+.section-heading h2{
+  color:var(--navy);
+  font-weight:900;
+  margin-top:10px;
+}
+.section-heading p{color:#667085;max-width:720px;margin:12px auto 0}
+.bg-soft{background:var(--soft)}
+.info-card,.program-card,.news-wrapper,.contact-card,.organization{
+  background:#fff;
+  border-radius:28px;
+  padding:30px;
+  box-shadow:0 18px 45px rgba(7,25,54,.10);
+  border:1px solid rgba(23,59,143,.08);
+}
+.info-card i,.program-card i{
+  width:58px;height:58px;border-radius:18px;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--telkom-red),var(--telkom-blue));
+  color:white;
+  font-size:28px;
+  margin-bottom:18px;
+}
+.info-card h4,.program-card h4{font-weight:900;color:var(--navy)}
+.info-card p,.program-card p{color:#667085;line-height:1.7}
+.program-card{
+  height:100%;
+  transition:.35s ease;
+}
+.program-card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 28px 65px rgba(228,0,43,.18);
+}
+.organization{
+  background:linear-gradient(135deg,#fff,#f8fbff);
+}
+.org-level,.org-box{
+  padding:16px;
+  border-radius:18px;
+  text-align:center;
+  font-weight:900;
+  background:linear-gradient(135deg,var(--telkom-blue),var(--telkom-red));
+  color:white;
+}
+.org-level{
+  max-width:260px;
+  margin:auto;
+  font-size:18px;
+}
+.org-line{
+  width:3px;height:32px;background:linear-gradient(var(--telkom-blue),var(--telkom-red));
+  margin:0 auto;
+}
+.news-wrapper{
+  max-width:980px;
+  margin:auto;
+}
+.news-header{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  padding-bottom:20px;
+  border-bottom:1px solid #e5e7eb;
+  margin-bottom:22px;
+}
+.news-category{
+  display:inline-block;
+  background:rgba(228,0,43,.1);
+  color:var(--telkom-red);
+  padding:8px 14px;
+  border-radius:999px;
+  font-weight:900;
+  margin-bottom:12px;
+}
+.news-header h3{font-weight:900;color:var(--navy)}
+.news-meta{
+  min-width:180px;
+  color:#667085;
+  font-weight:700;
+}
+.news-wrapper p{
+  font-size:17px;
+  line-height:1.85;
+  color:#475569;
+}
+.share-box{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-top:26px;
+  padding-top:20px;
+  border-top:1px solid #e5e7eb;
+  font-weight:800;
+}
+.share-box a,.socials a{
+  width:40px;height:40px;border-radius:50%;
+  display:inline-grid;place-items:center;
+  background:var(--soft);
+  color:var(--telkom-blue);
+  text-decoration:none;
+}
+.share-box a:hover,.socials a:hover{background:var(--telkom-red);color:white}
+.gallery-card,.placeholder-gallery{
+  height:360px;
+  border-radius:28px;
+  overflow:hidden;
+  position:relative;
+  cursor:pointer;
+  box-shadow:0 18px 45px rgba(7,25,54,.11);
+}
+.gallery-card img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:.45s ease;
+}
+.gallery-card:hover img{transform:scale(1.08)}
+.gallery-overlay{
+  position:absolute;inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:end;
+  padding:26px;
+  color:white;
+  background:linear-gradient(to top,rgba(7,25,54,.9),transparent);
+}
+.gallery-overlay i{font-size:34px}
+.placeholder-gallery{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:26px;
+  background:linear-gradient(135deg,#fff,#eef3ff);
+  border:2px dashed rgba(23,59,143,.28);
+}
+.placeholder-gallery i{
+  font-size:62px;
+  color:var(--telkom-red);
+}
+.placeholder-gallery h5{font-weight:900;color:var(--navy)}
+.placeholder-gallery p{color:#667085}
+.contact-section{
+  background:
+    radial-gradient(circle at 85% 20%,rgba(255,255,255,.22),transparent 24%),
+    linear-gradient(135deg,var(--navy),var(--telkom-blue),var(--telkom-red));
+}
+.contact-card p{
+  font-size:18px;
+  font-weight:700;
+  color:#475569;
+}
+.contact-card i{color:var(--telkom-red);margin-right:8px}
+.footer{
+  background:var(--navy);
+  color:#fff;
+}
+.floating-contact{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  width:58px;height:58px;border-radius:50%;
+  display:grid;place-items:center;
+  background:#25d366;
+  color:white;
+  text-decoration:none;
+  z-index:20;
+  font-size:28px;
+  box-shadow:0 16px 38px rgba(0,0,0,.24);
+}
+[data-bs-theme="dark"] body{background:#0b1220;color:#e5e7eb}
+[data-bs-theme="dark"] .custom-navbar.scrolled,
+[data-bs-theme="dark"] .info-card,
+[data-bs-theme="dark"] .program-card,
+[data-bs-theme="dark"] .news-wrapper,
+[data-bs-theme="dark"] .contact-card,
+[data-bs-theme="dark"] .organization,
+[data-bs-theme="dark"] .stat-card{
+  background:#111b2e;
+  color:#e5e7eb;
+}
+[data-bs-theme="dark"] .section-heading h2,
+[data-bs-theme="dark"] .info-card h4,
+[data-bs-theme="dark"] .program-card h4,
+[data-bs-theme="dark"] .news-header h3,
+[data-bs-theme="dark"] .navbar-brand strong{
+  color:#fff;
+}
+@media(max-width:991px){
+  .custom-navbar{background:rgba(255,255,255,.96)}
+  .hero-section h1{font-size:48px}
+  .poster-card{transform:none}
+  .floating-badge{left:18px}
+  .news-header{display:block}
+}
